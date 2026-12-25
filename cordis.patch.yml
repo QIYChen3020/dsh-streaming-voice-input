@@ -1,0 +1,3 @@
+- insert:
+    - id: streaming-voice-input
+      name: '@qiychen3020/dsh-streaming-voice-input'

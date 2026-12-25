@@ -1,0 +1,9 @@
+node_modules/
+.pnpm-store/
+.dsh-scratch/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.tgz

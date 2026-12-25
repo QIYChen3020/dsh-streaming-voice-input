@@ -1,0 +1,55 @@
+{
+  "name": "@qiychen3020/dsh-streaming-voice-input",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Streaming dictation for the DeepSeek Harness composer, following the recognizer configured by Voice input.",
+  "license": "MIT",
+  "author": "QIYChen3020",
+  "homepage": "https://github.com/QIYChen3020/dsh-streaming-voice-input#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QIYChen3020/dsh-streaming-voice-input.git"
+  },
+  "bugs": {
+    "url": "https://github.com/QIYChen3020/dsh-streaming-voice-input/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "voice-input",
+    "dictation",
+    "speech-to-text"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.5 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-experimental-client-ui-voice-input"
+      ]
+    }
+  }
+}

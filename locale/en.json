@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Streaming voice input",
+    "description": "Turns the composer microphone into streaming dictation: hold V to talk and release to finish, or use Ctrl+Alt+V to start and stop (both configurable on the plugin page). While recording the microphone icon turns light blue with a small, even-width, thin multicolor ring close around it, while the button background stays transparent. Quiet listening shows a perfect circle that turns slowly; speech turns the rim into a gentle, regular travelling ripple in several directions, growing with volume while staying outside the microphone. The Cancel and Finish buttons are gone. It follows the recognizer, language and Auto selection configured in Voice input (local or cloud). The plain-text draft updates while you speak; you can append another part after finishing, and the result is one undoable insert. Images and file attachments stay intact and do not block dictation. Long speech rolls into internal segments at pauses or about 20 seconds, so there is no 120-second recording limit; each refresh re-recognizes the current segment, not native model streaming. A cloud selection makes repeated, billable calls. Dictation continues when you switch tabs or windows. The plugin replaces the stock voice-input button while enabled; remove it to restore the stock button."
+  }
+}
