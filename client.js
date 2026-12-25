@@ -10,7 +10,7 @@
  * tokens. No Harness Client package is imported.
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-streaming-voice-input',
+  id: '@qiychen3020/dsh-streaming-voice-input',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
@@ -1515,7 +1515,7 @@ window.__ModuleLoader__.load({
             inject: () => api
           }, StreamingVoice));
           scope.slots.inject('plugins.bundle.config', () => scope.slots.register({
-            name: 'plugins.bundle.config', key: '@local/dsh-streaming-voice-input', locale: NS,
+            name: 'plugins.bundle.config', key: '@qiychen3020/dsh-streaming-voice-input', locale: NS,
             inject: () => api
           }, StreamingVoiceSettings));
         });
